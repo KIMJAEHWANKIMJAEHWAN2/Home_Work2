@@ -1,0 +1,24 @@
+{
+  "playlists":[
+    {
+      "order" : 0,
+      "playlistTitle": "재현",
+      "musicIndices": [0,1,2]
+    },
+    {
+      "order" : 1,
+      "playlistTitle": "준석",
+      "musicIndices": [3,4,5]
+    },
+    {
+      "order" : 2,
+      "playlistTitle": "현주",
+      "musicIndices": [6,7,8]
+    },
+    {
+      "order" : 3,
+      "playlistTitle": "상훈",
+      "musicIndices": [9,10,11]
+    }
+  ]
+}
